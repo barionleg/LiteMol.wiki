@@ -1,5 +1,6 @@
-[Welcome to the LiteMol wiki!
-](https://github.com/barionleg/LiteMol/wiki/)
+[Welcome to the LiteMol wiki!](https://github.com/barionleg/LiteMol/wiki/)
+
+https://litemol.org/Viewer/
 
 https://barionleg.github.io/LiteMol/web/index.html
 
